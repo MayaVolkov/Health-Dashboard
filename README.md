@@ -1,24 +1,23 @@
 # Maya Health Data
 
-How do big life changes show up in the way I move? This project uses my own
-iPhone step data and Planet Fitness check-ins from January 2024 to December 2026,
-covering college, working two jobs, and a summer internship in Israel.
+How do big life changes show up in the way I move? I used three years of my own
+iPhone step data and gym check-ins to find out.
+
+**[View the interactive dashboard](https://public.tableau.com/app/profile/maya.volkov/viz/MayaHealthData/HowmylifechangesthewayImove)**
+
+## What I found
+- I take 27% more steps on a typical gym day (median 6,964 vs. 5,473)
+- My most active month was June 2026, during my internship in Israel, when I didn't go to the gym once
+- My gym habit started in August 2025, months earlier than I thought
 
 ## What I did
-- Parsed a 377 MB Apple Health export (864,000+ records) into a pandas DataFrame
-- Filtered out readings from other people's devices that were mixed into my data
+- Parsed a 377 MB Apple Health export (864,000+ records) with pandas
+- Filtered out readings from other people's devices
 - Turned individual step readings into daily totals
-- Built a dataset of 150 gym check-ins and matched it to my daily steps
-
-## Questions I'm exploring
-- Do I walk more on gym days or rest days?
-- When did going to the gym become a habit?
-- How did my steps change while I was living in Israel?
+- Matched 153 gym check-ins to my daily steps
+- Built an interactive dashboard in Tableau
 
 ## Tools
-Python, pandas, Google Colab
-
-## Status
-In progress. Next step: an interactive Tableau dashboard.
+Python, pandas, Google Colab, Tableau
 
 *Raw health data is not included for privacy.*
