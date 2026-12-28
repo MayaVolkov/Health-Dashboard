@@ -3,7 +3,9 @@
 How do big life changes show up in the way I move? I used three years of my own
 iPhone step data and gym check-ins to find out.
 
-**[View the interactive dashboard](https://public.tableau.com/app/profile/maya.volkov/viz/MayaHealthData/HowmylifechangesthewayImove)**
+[![Maya Health Data dashboard](How%20my%20life%20changes%20the%20way%20I%20move.png)](https://public.tableau.com/app/profile/maya.volkov/viz/MayaHealthData/HowmylifechangesthewayImove)
+
+*Click the image to explore the interactive version on Tableau Public.*
 
 ## What I found
 - I take 27% more steps on a typical gym day (median 6,964 vs. 5,473)
